@@ -1,0 +1,28 @@
+[
+  {
+    "id": "EMP001",
+    "employeeId": "EMP001",
+    "name": "Suresh Kumar",
+    "email": "suresh@bank.com",
+    "password": "Emp@12345",
+    "phone": "9988776655",
+    "designation": "Bank Manager",
+    "branch": "Chennai",
+    "salary": 50000,
+    "status": "active",
+    "createdAt": "2026-05-18T12:00:00Z"
+  },
+  {
+    "id": "EMP002",
+    "employeeId": "EMP002",
+    "name": "Anjali Mehta",
+    "email": "anjali@bank.com",
+    "password": "Emp@67890",
+    "phone": "8877665544",
+    "designation": "Loan Officer",
+    "branch": "Bangalore",
+    "salary": 45000,
+    "status": "active",
+    "createdAt": "2026-05-18T12:00:00Z"
+  }
+]

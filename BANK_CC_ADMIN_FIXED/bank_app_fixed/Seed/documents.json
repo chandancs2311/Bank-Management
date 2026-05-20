@@ -1,0 +1,21 @@
+
+[
+  {
+    "id": "DOC001",
+    "userId": "USER001",
+    "aadhaarUrl": "https://dummyurl.com/aadhaar1.pdf",
+    "panUrl": "https://dummyurl.com/pan1.pdf",
+    "photoUrl": "https://dummyurl.com/photo1.jpg",
+    "status": "uploaded",
+    "createdAt": "2026-05-19T13:00:00Z"
+  },
+  {
+    "id": "DOC002",
+    "userId": "USER002",
+    "aadhaarUrl": "https://dummyurl.com/aadhaar2.pdf",
+    "panUrl": "https://dummyurl.com/pan2.pdf",
+    "photoUrl": "https://dummyurl.com/photo2.jpg",
+    "status": "verified",
+    "createdAt": "2026-05-19T13:00:00Z"
+  }
+]

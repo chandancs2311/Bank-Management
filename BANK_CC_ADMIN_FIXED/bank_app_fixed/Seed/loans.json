@@ -1,0 +1,27 @@
+
+[
+  {
+    "id": "LOAN001",
+    "loanId": "LOAN001",
+    "userId": "USER001",
+    "loanType": "Home Loan",
+    "amount": 500000,
+    "interestRate": 8.5,
+    "durationMonths": 60,
+    "status": "pending",
+    "approvedBy": "",
+    "createdAt": "2026-05-18T12:00:00Z"
+  },
+  {
+    "id": "LOAN002",
+    "loanId": "LOAN002",
+    "userId": "USER002",
+    "loanType": "Car Loan",
+    "amount": 300000,
+    "interestRate": 9.2,
+    "durationMonths": 48,
+    "status": "approved",
+    "approvedBy": "ADMIN001",
+    "createdAt": "2026-05-18T12:00:00Z"
+  }
+]

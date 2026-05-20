@@ -1,0 +1,32 @@
+[
+  {
+    "id": "USER001",
+    "uid": "USER001",
+    "fullName": "Rahul Sharma",
+    "email": "rahul@gmail.com",
+    "password": "User@12345",
+    "phone": "9876543210",
+    "aadhaar": "123412341234",
+    "pan": "ABCDE1234F",
+    "address": "Chennai",
+    "status": "pending",
+    "role": "customer",
+    "initialDeposit": 1000
+  },
+  [
+  {
+    "id": "USER002",
+    "uid": "USER002",
+    "fullName": "Priya Nair",
+    "email": "priya@gmail.com",
+    "password": "User@12345",
+    "phone": "9123456780",
+    "aadhaar": "567856785678",
+    "pan": "PQRSX6789K",
+    "address": "Bangalore",
+    "status": "active",
+    "role": "customer",
+    "initialDeposit": 5000
+  }
+]
+]

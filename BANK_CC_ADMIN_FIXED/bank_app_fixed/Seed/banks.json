@@ -1,0 +1,24 @@
+[
+  {
+    "id": "BANK001",
+    "bankId": "bank001",
+    "bankName": "CC Bank",
+    "ifsc": "CCBK0001",
+    "branch": "Chennai Main Branch",
+    "address": "Anna Nagar, Chennai",
+    "phone": "04412345678",
+    "email": "support@ccbank.com",
+    "createdAt": "2026-05-18T12:00:00Z"
+  },
+  {
+    "id": "BANK002",
+    "bankId": "bank002",
+    "bankName": "CC Bank",
+    "ifsc": "CCBK0002",
+    "branch": "Bangalore Branch",
+    "address": "MG Road, Bangalore",
+    "phone": "08012345678",
+    "email": "bangalore@ccbank.com",
+    "createdAt": "2026-05-18T12:00:00Z"
+  }
+]

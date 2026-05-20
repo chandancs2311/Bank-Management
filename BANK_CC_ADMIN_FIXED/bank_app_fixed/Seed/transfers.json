@@ -1,0 +1,23 @@
+
+[
+  {
+    "id": "TRF001",
+    "transferId": "TRF001",
+    "senderAccount": "ACC10001",
+    "receiverAccount": "ACC10002",
+    "amount": 1000,
+    "transferMode": "IMPS",
+    "status": "success",
+    "createdAt": "2026-05-18T12:00:00Z"
+  },
+  {
+    "id": "TRF002",
+    "transferId": "TRF002",
+    "senderAccount": "ACC10002",
+    "receiverAccount": "ACC10001",
+    "amount": 2000,
+    "transferMode": "NEFT",
+    "status": "pending",
+    "createdAt": "2026-05-18T12:00:00Z"
+  }
+]

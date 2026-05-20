@@ -1,0 +1,76 @@
+/* ── styles/theme.css — CC Bank · Bank of Baroda inspired ── */
+
+:root {
+  /* ── Brand Palette ── */
+  --brand-maroon-deep: #1a0505;
+  --brand-maroon:      #3d0c00;
+  --brand-red:         #c8190f;
+  --brand-red-bright:  #e2231a;
+  --brand-red-light:   #ef3a31;
+  --brand-orange:      #f26522;
+  --brand-gold:        #f5a623;
+  --brand-gold-light:  #ffbb3d;
+  --brand-gold-dark:   #c07c00;
+
+  /* ── Nav ── */
+  --nav-bg:     linear-gradient(135deg, #b01010 0%, #c8190f 40%, #e2231a 100%);
+  --nav-height: 70px;
+
+  /* ── Sidebar ── */
+  --sidebar-bg:    #1a0505;
+  --sidebar-w:     260px;
+  --sidebar-text:  rgba(255,255,255,0.75);
+  --sidebar-hover: rgba(245,166,35,0.08);
+  --sidebar-active-bg:   rgba(245,166,35,0.12);
+  --sidebar-active-text: #f5a623;
+
+  /* ── Page Backgrounds ── */
+  --bg-body:   #f7f4f1;
+  --bg-page:   #faf8f6;
+  --bg-card:   #ffffff;
+  --bg-input:  #fdfcfb;
+  --bg-hover:  #fef9f5;
+
+  /* ── Text ── */
+  --text-primary:   #1a0505;
+  --text-secondary: #5a3a2a;
+  --text-muted:     #8a6a5a;
+  --text-light:     #b09080;
+
+  /* ── Borders ── */
+  --border-light:  rgba(0,0,0,0.06);
+  --border-medium: rgba(0,0,0,0.1);
+  --border-brand:  rgba(200,25,15,0.2);
+
+  /* ── Status Colors ── */
+  --status-approved-bg:  rgba(22,163,74,0.1);
+  --status-approved-txt: #15803d;
+  --status-approved-bdr: rgba(22,163,74,0.25);
+  --status-pending-bg:   rgba(234,179,8,0.1);
+  --status-pending-txt:  #a16207;
+  --status-pending-bdr:  rgba(234,179,8,0.25);
+  --status-rejected-bg:  rgba(200,25,15,0.08);
+  --status-rejected-txt: #b91c1c;
+  --status-rejected-bdr: rgba(200,25,15,0.2);
+  --status-hold-bg:      rgba(234,88,12,0.1);
+  --status-hold-txt:     #c2410c;
+  --status-hold-bdr:     rgba(234,88,12,0.25);
+
+  /* ── Shadows ── */
+  --shadow-xs:  0 1px 3px rgba(0,0,0,0.06);
+  --shadow-sm:  0 2px 8px rgba(0,0,0,0.08);
+  --shadow-md:  0 4px 20px rgba(0,0,0,0.1);
+  --shadow-lg:  0 8px 40px rgba(0,0,0,0.14);
+  --shadow-red: 0 4px 18px rgba(200,25,15,0.35);
+
+  /* ── Radii ── */
+  --radius-sm:  6px;
+  --radius-md:  10px;
+  --radius-lg:  16px;
+  --radius-xl:  20px;
+
+  /* ── Transitions ── */
+  --t-fast:   0.15s ease;
+  --t-normal: 0.25s ease;
+  --t-slow:   0.4s ease;
+}

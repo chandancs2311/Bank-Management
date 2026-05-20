@@ -1,0 +1,106 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ── Helper functions ──────────────────────────────────────────────────
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    // Reads the role from the users collection (NOT a separate admins collection)
+    function getUserRole() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && getUserRole() == "admin";
+    }
+
+    function isEmployee() {
+      return isSignedIn() && (getUserRole() == "employee" || getUserRole() == "admin");
+    }
+
+    // ── Users collection ──────────────────────────────────────────────────
+    match /users/{userId} {
+      // Anyone signed in can create (needed for registration)
+      allow create: if isSignedIn();
+      // Users can read their own doc; admins/employees can read all
+      allow read:   if isSignedIn() && (request.auth.uid == userId || isEmployee());
+      // Users can update their own doc; admins can update any
+      allow update: if isSignedIn() && (request.auth.uid == userId || isAdmin());
+      allow delete: if isAdmin();
+    }
+
+    // ── Accounts collection ───────────────────────────────────────────────
+    match /accounts/{accountId} {
+      // Read: owner of the account, or admin/employee
+      allow read:   if isSignedIn() && (
+                      resource.data.userId == request.auth.uid || isEmployee()
+                    );
+      // Create: any signed-in user (registration creates their account)
+      allow create: if isSignedIn();
+      // Update: account owner (balance changes via transfers) or admin
+      allow update: if isSignedIn() && (
+                      resource.data.userId == request.auth.uid || isAdmin()
+                    );
+      allow delete: if isAdmin();
+    }
+
+    // ── Transactions ──────────────────────────────────────────────────────
+    match /transactions/{txnId} {
+      allow read:   if isSignedIn();
+      allow create: if isSignedIn();
+      // Only admin can modify or delete transaction records
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // ── Loans ─────────────────────────────────────────────────────────────
+    match /loans/{loanId} {
+      allow read:   if isSignedIn() && (
+                      resource.data.userId == request.auth.uid || isEmployee()
+                    );
+      allow create: if isSignedIn();
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // ── Cards ─────────────────────────────────────────────────────────────
+    match /cards/{cardId} {
+      allow read:   if isSignedIn() && (
+                      resource.data.userId == request.auth.uid || isEmployee()
+                    );
+      allow create: if isSignedIn();
+      allow update: if isSignedIn() && (
+                      resource.data.userId == request.auth.uid || isAdmin()
+                    );
+      allow delete: if isAdmin();
+    }
+
+    // ── KYC Documents ─────────────────────────────────────────────────────
+    match /documents/{docId} {
+      allow read:   if isSignedIn() && (
+                      resource.data.userId == request.auth.uid || isEmployee()
+                    );
+      allow create: if isSignedIn();
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // ── Employees ─────────────────────────────────────────────────────────
+    match /employees/{empId} {
+      allow read:   if isEmployee();
+      allow create: if isAdmin();
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // ── Account Requests ──────────────────────────────────────────────────
+    match /account_requests/{id} {
+      allow create: if isSignedIn();
+      allow read:   if isSignedIn();
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+  }
+}

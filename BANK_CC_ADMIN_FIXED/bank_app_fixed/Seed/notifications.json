@@ -1,0 +1,23 @@
+
+[
+  {
+    "id": "NOT001",
+    "notificationId": "NOT001",
+    "userId": "USER001",
+    "title": "Account Approved",
+    "message": "Your account has been approved successfully.",
+    "type": "account",
+    "isRead": false,
+    "createdAt": "2026-05-18T12:00:00Z"
+  },
+  {
+    "id": "NOT002",
+    "notificationId": "NOT002",
+    "userId": "USER002",
+    "title": "Loan Approved",
+    "message": "Your car loan has been approved.",
+    "type": "loan",
+    "isRead": false,
+    "createdAt": "2026-05-18T12:00:00Z"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "ADMIN001",
+    "uid": "ADMIN001",
+    "name": "Chandan",
+    "email": "admin@ccbank.com",
+    "password": "Admin@12345",
+    "role": "admin",
+    "phone": "9876543210",
+    "status": "active",
+    "createdAt": "2026-05-18T12:00:00Z"
+  }
+]

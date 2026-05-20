@@ -1,0 +1,210 @@
+/* styles/admin.css */
+
+/* ── Missing variable aliases for admin components ── */
+:root {
+  --accent:        var(--brand-red, #c8190f);
+  --accent-light:  rgba(200,25,15,0.06);
+  --border-color:  rgba(0,0,0,0.09);
+  --text-main:     var(--text-primary, #1a0505);
+  --text-light:    var(--text-secondary, #5a3a2a);
+}
+
+/* Forms & Filters */
+.admin-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.admin-search-input {
+  background-color: #ffffff;
+  border: 1.5px solid var(--border-color);
+  color: var(--text-main);
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  width: 100%;
+  max-width: 320px;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.admin-search-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(255, 69, 0, 0.1);
+}
+
+/* Tables */
+.admin-table-container {
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.admin-table th {
+  background-color: var(--accent-light);
+  color: var(--accent);
+  font-weight: 700;
+  padding: 16px;
+  border-bottom: 2px solid var(--border-color);
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+}
+
+.admin-table td {
+  padding: 16px;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-light);
+}
+
+.admin-table tbody tr:hover {
+  background-color: #fdfaf9;
+}
+
+.admin-table code {
+  background-color: #f5eae7;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 0.85rem;
+  color: var(--accent);
+}
+
+/* Status Badges */
+.status-badge {
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 12px;
+  text-transform: uppercase;
+  display: inline-block;
+}
+
+.status-active,
+.status-success,
+.status-approved,
+.status-verified {
+  background-color: #e6fcf5;
+  color: #0ca678;
+  border: 1px solid #c3fae8;
+}
+
+.status-pending,
+.status-uploaded {
+  background-color: #fff9db;
+  color: #f59f00;
+  border: 1px solid #fff3bf;
+}
+
+.status-hold {
+  background-color: #fff0f6;
+  color: #d6336c;
+  border: 1px solid #ffdeeb;
+}
+
+.status-rejected,
+.status-failure {
+  background-color: #fff5f5;
+  color: #fa5252;
+  border: 1px solid #ffe3e3;
+}
+
+/* Buttons inside Grid */
+.action-btn-group {
+  display: flex;
+  gap: 8px;
+}
+
+.action-btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+}
+
+.btn-approve {
+  background-color: var(--accent);
+  color: white;
+}
+
+.btn-approve:hover {
+  background-color: #e03e00;
+}
+
+.btn-reject {
+  background-color: #fff5f5;
+  color: #fa5252;
+  border: 1.5px solid #ffe3e3;
+}
+
+.btn-reject:hover {
+  background-color: #fa5252;
+  color: white;
+}
+
+/* Admin Multi-Column Form inside Dashboard Panel */
+.admin-form {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .admin-form {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.btn-submit {
+  background: linear-gradient(90deg, orangered, #ff5e3a);
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(255, 69, 0, 0.15);
+}
+
+.btn-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(255, 69, 0, 0.25);
+}
+
+.btn-submit:active {
+  transform: translateY(0);
+}
+
+.limit-input {
+  background: white;
+  border: 1.5px solid var(--border-color);
+  color: var(--text-main);
+  border-radius: 6px;
+  padding: 6px 10px;
+  outline: none;
+}
+
+.limit-input:focus {
+  border-color: var(--accent);
+}

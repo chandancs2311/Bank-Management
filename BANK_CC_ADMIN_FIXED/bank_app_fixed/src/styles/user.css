@@ -1,0 +1,222 @@
+/* styles/user.css */
+
+/* Banners (e.g. Pending Status Alert) */
+.pending-banner {
+  background-color: #fff9db;
+  border: 1px solid #ffe3e3;
+  border-left: 5px solid var(--warning);
+  color: #856404;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 32px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  animation: fadeIn 0.4s ease;
+}
+
+.pending-banner-title {
+  font-size: 1.05rem;
+  font-weight: bold;
+  margin: 0 0 6px 0;
+  color: #ea580c;
+}
+
+.pending-banner-desc {
+  font-size: 0.9rem;
+  margin: 0;
+  line-height: 1.5;
+  color: #7c2d12;
+}
+
+/* Account Details Grid */
+.account-details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+  border-top: 1.5px solid var(--border-color);
+  padding-top: 24px;
+}
+
+.detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.detail-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.detail-value {
+  font-size: 1.05rem;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.detail-value code {
+  background-color: #f5eae7;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: monospace;
+  color: var(--accent);
+}
+
+/* Transfer Page Layout */
+.transfer-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.transfer-form {
+  background-color: var(--bg-panel);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 4px 12px rgba(255, 69, 0, 0.03);
+}
+
+.transfer-btn {
+  background: linear-gradient(90deg, orangered, #ff5e3a);
+  color: white;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 16px;
+  transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(255, 69, 0, 0.15);
+}
+
+.transfer-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(255, 69, 0, 0.25);
+}
+
+/* Premium Credit Card Display */
+.credit-card-preview {
+  background: linear-gradient(135deg, #1e293b 30%, #475569 70%, #ff4500 100%);
+  color: white;
+  border-radius: 16px;
+  padding: 24px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.credit-card-preview::before {
+  content: "";
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 150px;
+  height: 150px;
+  background: rgba(255, 69, 0, 0.15);
+  border-radius: 50%;
+  filter: blur(20px);
+}
+
+.card-chip {
+  width: 45px;
+  height: 35px;
+  background: linear-gradient(135deg, #ffe082, #ffb300);
+  border-radius: 6px;
+  margin-top: 12px;
+}
+
+.card-number {
+  font-size: 1.25rem;
+  letter-spacing: 2px;
+  font-family: 'Courier New', Courier, monospace;
+  margin: 16px 0;
+  font-weight: bold;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.card-holder {
+  font-size: 0.7rem;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Transaction Statement Lists */
+.txn-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.txn-item {
+  background-color: var(--bg-panel);
+  border: 1px solid var(--border-color);
+  padding: 16px 20px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.txn-item:hover {
+  transform: translateX(4px);
+}
+
+.txn-left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.txn-title {
+  font-weight: bold;
+  color: var(--text-main);
+  font-size: 0.95rem;
+}
+
+.txn-date {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.txn-amount {
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.inflow {
+  color: #0ca678;
+}
+
+.outflow {
+  color: #fa5252;
+}
+
+/* ── Variable aliases for user components ── */
+:root {
+  --warning:    #f59f00;
+  --bg-panel:   #ffffff;
+  --text-muted: var(--text-secondary, #5a3a2a);
+  --text-main:  var(--text-primary, #1a0505);
+  --accent:     var(--brand-red, #c8190f);
+  --border-color: rgba(0,0,0,0.09);
+}

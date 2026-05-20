@@ -1,0 +1,25 @@
+
+[
+  {
+    "id": "TXN001",
+    "transactionId": "TXN001",
+    "fromAccount": "ACC10001",
+    "toAccount": "ACC10002",
+    "amount": 500,
+    "type": "transfer",
+    "status": "success",
+    "description": "Money Transfer",
+    "createdAt": "2026-05-18T12:00:00Z"
+  },
+  {
+    "id": "TXN002",
+    "transactionId": "TXN002",
+    "fromAccount": "ACC10002",
+    "toAccount": "ACC10001",
+    "amount": 1000,
+    "type": "deposit",
+    "status": "success",
+    "description": "Cash Deposit",
+    "createdAt": "2026-05-18T12:00:00Z"
+  }
+]

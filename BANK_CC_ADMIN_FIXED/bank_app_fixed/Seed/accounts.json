@@ -1,0 +1,30 @@
+[
+  {
+    "id": "ACC10001",
+    "accountNumber": "ACC10001",
+    "userId": "USER001",
+    "bankName": "CC Bank",
+    "ifsc": "CCBK0001",
+    "branch": "Chennai",
+    "accountType": "savings",
+    "balance": 1000,
+    "transferLimit": 25000,
+    "status": "active",
+    "createdAt": "2026-05-18T12:00:00Z"
+  },
+  {
+    
+  "id": "ACC10002",
+  "accountNumber": "ACC10002",
+  "userId": "USER002",
+  "bankName": "CC Bank",
+  "ifsc": "CCBK0002",
+  "branch": "Bangalore",
+  "accountType": "savings",
+  "balance": 10000,
+  "transferLimit": 50000,
+  "status": "active",
+  "createdAt": "2026-05-18T12:00:00Z"
+
+  }
+]
